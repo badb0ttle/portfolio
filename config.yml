@@ -97,6 +97,20 @@ locales:
         title: 经历
         icon: graduation-cap
         data:
+          - type: work
+            place: 比特鹰科技有限公司（深圳）
+            time: 2026.07–2026.09
+            title: AI 应用开发工程师
+            icon: fa7-solid:robot
+            content: |-
+              从 0 到 1 参与 **AI Agent** 与 **Skill** 体系设计和技术选型，完成场景拆解、能力边界定义及工具调用流程设计。
+
+              完成 **Higgs Avatar** 等语音智能体实时数字人能力的多厂商调研、本地测试与接口限制验证，输出专项调研文档，为技术接入和落地决策提供依据。
+
+              快速理解复杂需求与系统链路，将产品需求拆解为数据流、状态流和接口契约，参与 AI 微服务开发、测试验证、PR 交付和部署联调。
+
+              协同产品、前后端、DAG 及数据服务团队推进需求落地，结合 **Prometheus** 指标、阿里云 **ARMS** 监控告警、**Langfuse Trace** 和结构化日志排查跨服务问题，推动修复、测试和上线闭环。
+
           - type: project
             place: 厦门大学
             time: 至今
@@ -130,6 +144,18 @@ locales:
         title: 项目
         icon: book
         data:
+          - title: AI 智能分析平台
+            logo: /icon.svg
+            description: |-
+              基于 DAG 状态机与消息队列的 AI 微服务平台，面向多源信息智能分析场景，集成大模型、Agent 工具调用、异步 Worker、结构化输出与可观测性能力，形成从任务编排、模型推理、结果聚合到监控告警的完整链路。
+
+              **技术栈：** Python / FastAPI / Agno Agent / Pydantic / SQLAlchemy / PostgreSQL / Redis / Kafka / RabbitMQ / Langfuse / Prometheus / 阿里云 ARMS / OpenTelemetry / Docker
+
+              **个人职责：** 参与 AI Agent 与 Skill 体系设计、场景拆解和技术选型；完成语音智能体实时数字人能力调研、测试和接口验证；参与后端开发、链路排障、接口协同、测试联调和部署交付。
+
+              **亮点：** Agent 工程化支持工具白名单、结构化输出、超时控制、重试与模型降级；结合 Langfuse、Prometheus、ARMS 和日志定位跨服务问题；协同多团队完成方案评审、PR 交付、测试联调与部署闭环。
+            category: AI 应用 / 后端工程化
+
           - title: 翻转客 — O-PIRTAS 教学智能体
             logo: /opirtas-logo.png
             description: |-
@@ -330,6 +356,20 @@ locales:
         title: Experience
         icon: graduation-cap
         data:
+          - type: work
+            place: Bite Eagle Technology Co., Ltd. (Shenzhen)
+            time: Jul 2026–Sep 2026
+            title: AI Application Development Engineer
+            icon: fa7-solid:robot
+            content: |-
+              Participated in the design and technical selection of an **AI Agent** and **Skill** system from the ground up, including scenario decomposition, capability boundaries, and tool-calling flows.
+
+              Researched, locally tested, and validated interface constraints of multi-vendor real-time digital human capabilities for voice agents, including **Higgs Avatar**. Produced a focused report to support integration and delivery decisions.
+
+              Translated complex requirements into data flows, state transitions, and interface contracts. Contributed to AI microservice development, testing, pull-request delivery, and deployment integration.
+
+              Collaborated with product, frontend, backend, DAG, and data-service teams. Used **Prometheus**, Alibaba Cloud **ARMS**, **Langfuse Trace**, and structured logs to diagnose cross-service issues and close the fix-test-release loop.
+
           - type: project
             place: Xiamen University
             time: Present
@@ -363,6 +403,18 @@ locales:
         title: Projects
         icon: book
         data:
+          - title: AI Intelligent Analysis Platform
+            logo: /icon.svg
+            description: |-
+              An AI microservice platform built on DAG state machines and message queues for multi-source information analysis. It combines LLM inference, Agent tool calling, asynchronous workers, structured outputs, and observability into an end-to-end workflow.
+
+              **Tech stack:** Python / FastAPI / Agno Agent / Pydantic / SQLAlchemy / PostgreSQL / Redis / Kafka / RabbitMQ / Langfuse / Prometheus / Alibaba Cloud ARMS / OpenTelemetry / Docker
+
+              **Role:** Contributed to Agent and Skill architecture, scenario decomposition, vendor research, local testing, backend development, incident diagnosis, integration testing, and deployment delivery.
+
+              **Highlights:** Engineered tool allowlists, structured outputs, timeouts, retries, and model fallbacks; diagnosed cross-service issues with traces, metrics, alerts, and logs; coordinated reviews, pull requests, integration tests, and releases across multiple teams.
+            category: AI Applications / Backend Engineering
+
           - title: Flipped Guest — O-PIRTAS Teaching Agent
             logo: /opirtas-logo.png
             description: |-
