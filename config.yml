@@ -154,7 +154,9 @@ locales:
               **个人职责：** 参与 AI Agent 与 Skill 体系设计、场景拆解和技术选型；完成语音智能体实时数字人能力调研、测试和接口验证；参与后端开发、链路排障、接口协同、测试联调和部署交付。
 
               **亮点：** Agent 工程化支持工具白名单、结构化输出、超时控制、重试与模型降级；结合 Langfuse、Prometheus、ARMS 和日志定位跨服务问题；协同多团队完成方案评审、PR 交付、测试联调与部署闭环。
-            category: AI 应用 / 后端工程化
+
+              公司内部项目，因保密要求暂不提供公开访问链接。
+            category: AI 应用 / 后端工程化 · 内部项目
 
           - title: 翻转客 — O-PIRTAS 教学智能体
             logo: /opirtas-logo.png
@@ -413,7 +415,9 @@ locales:
               **Role:** Contributed to Agent and Skill architecture, scenario decomposition, vendor research, local testing, backend development, incident diagnosis, integration testing, and deployment delivery.
 
               **Highlights:** Engineered tool allowlists, structured outputs, timeouts, retries, and model fallbacks; diagnosed cross-service issues with traces, metrics, alerts, and logs; coordinated reviews, pull requests, integration tests, and releases across multiple teams.
-            category: AI Applications / Backend Engineering
+
+              Internal company project. Public access link is unavailable due to confidentiality requirements.
+            category: AI Applications / Backend Engineering · Internal Project
 
           - title: Flipped Guest — O-PIRTAS Teaching Agent
             logo: /opirtas-logo.png
