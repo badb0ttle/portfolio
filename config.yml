@@ -158,6 +158,22 @@ locales:
               公司内部项目，因保密要求暂不提供公开访问链接。
             category: AI 应用 / 后端工程化 · 内部项目
 
+          - title: B 站视频总结 Bot
+            logo: /icon.svg
+            description: |-
+              把 B 站链接发给 Telegram，先收到带时间戳的总结。点选后再由 Codex 生成 Markdown，用 VuePress 构建手机预览。
+
+              Node.js 服务以 macOS LaunchAgent 运行。发布前核对草稿版本、内容哈希和博客基准提交。
+            category: 个人项目 / AI 自动化
+            actions:
+              - text: GitHub
+                link: https://github.com/badb0ttle/video-blog-bot
+                icon: fa7-brands:github
+
+              - text: 制作笔记
+                link: https://blog.hjhai.xyz/Tools/bilibili-telegram-codex-bot.html
+                icon: external-link
+
           - title: 翻转客 — O-PIRTAS 教学智能体
             logo: /opirtas-logo.png
             description: |-
@@ -418,6 +434,22 @@ locales:
 
               Internal company project. Public access link is unavailable due to confidentiality requirements.
             category: AI Applications / Backend Engineering · Internal Project
+
+          - title: Bilibili Video Summary Bot
+            logo: /icon.svg
+            description: |-
+              Send a Bilibili link in Telegram to get a timestamped summary. On request, Codex turns it into a Markdown draft and VuePress builds a mobile preview.
+
+              The Node.js service runs as a macOS LaunchAgent. Before publishing, it checks the approved draft version, content hash, and blog base commit.
+            category: Personal Project / AI Automation
+            actions:
+              - text: GitHub
+                link: https://github.com/badb0ttle/video-blog-bot
+                icon: fa7-brands:github
+
+              - text: Build Notes
+                link: https://blog.hjhai.xyz/Tools/bilibili-telegram-codex-bot.html
+                icon: external-link
 
           - title: Flipped Guest — O-PIRTAS Teaching Agent
             logo: /opirtas-logo.png
